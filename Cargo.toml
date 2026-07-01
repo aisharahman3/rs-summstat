@@ -1,0 +1,7 @@
+[package]
+authors = ["Jonas Reuter"]
+name = "summstat"
+version = "0.9.4"
+edition = "2021"
+description = "Descriptive statistics for f64 slices: mean, variance, quantiles, skewness, kurtosis, and a streaming accumulator."
+license = "ISC"
